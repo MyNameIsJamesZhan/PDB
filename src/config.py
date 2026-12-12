@@ -4,6 +4,12 @@ Central configuration constants for PDB.
 Edit these values to change defaults across the pipeline (prompts, CLI defaults,
 evaluator tolerance) without hunting through individual files.
 """
+import re
+
+# --- Shared regexes ---
+# Lives here, not in module.py, so the evaluator / dataset handlers can use it
+# without importing dspy.
+SIMPLE_CODE_BLOCK_REGEX = re.compile(r"```(.*?)```", re.DOTALL | re.IGNORECASE)
 
 # --- Multiline bug parameters ---
 # NOTE: [design thought] MIN/MAX multiline lines are used in:

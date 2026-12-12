@@ -7,10 +7,9 @@ via dspy.Predict. Prompt text is intentionally left unchanged.
 import dspy
 import re
 
-from config import MIN_MULTILINES, MAX_MULTILINES
+from config import MIN_MULTILINES, MAX_MULTILINES, SIMPLE_CODE_BLOCK_REGEX
 
 CODE_BLOCK_REGEX = re.compile(r"```(?:python)?\s*\n(.*?)```", re.DOTALL | re.IGNORECASE)
-SIMPLE_CODE_BLOCK_REGEX = re.compile(r"```(.*?)```", re.DOTALL | re.IGNORECASE)
 DIFF_STR_PATTERN = re.compile(r"^(\d+): (.*) --> (.*)$")
 
 
