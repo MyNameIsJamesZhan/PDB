@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import ClassVar
 
 from utils import get_indentation
-from module import SIMPLE_CODE_BLOCK_REGEX
+from config import SIMPLE_CODE_BLOCK_REGEX
 
 
 # NOTE: We use an ABC rather than duck typing so that forgetting to implement
